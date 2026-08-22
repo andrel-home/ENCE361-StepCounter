@@ -1,0 +1,98 @@
+Configuration	StepCounter
+STM32CubeMX 	6.16.1
+Date	03/04/2026
+MCU	STM32C071RBTx
+
+
+
+PERIPHERALS	MODES	FUNCTIONS	PINS
+ADC1	IN11	ADC1_IN11	PC4
+ADC1	IN12	ADC1_IN12	PC5
+DEBUG	Serial Wire	DEBUG_SWCLK	PA14-BOOT0
+DEBUG	Serial Wire	DEBUG_SWDIO	PA13
+I2C1	I2C	I2C1_SCL	PB8
+I2C1	I2C	I2C1_SDA	PB9
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+1	PC11	GPIO_Input	SW1
+2	PC12	GPIO_Output	RGB_DS4
+3	PC13	GPIO_Input	SW4
+6	PF3	GPIO_Output	RGB_DS1
+14	PC1	GPIO_Input	SW2
+15	PC2	GPIO_Output	RGB_DS2
+22	PA5	GPIO_Output	LD1
+25	PC4	ADC1_IN11	JOYSTICK_Y
+26	PC5	ADC1_IN12	JOYSTICK_X
+28	PB1	GPIO_Input	JOYSTICK_CLICK
+38	PC6	GPIO_Output	RGB_DS3
+45	PA13	DEBUG_SWDIO	
+46	PA14-BOOT0	DEBUG_SWCLK	
+49	PC9	GPIO_Output	LD2
+52	PD2	GPIO_Output	RGB_GREEN
+53	PD3	GPIO_Output	RGB_RED
+54	PD4	GPIO_Output	RGB_BLUE
+62	PB8	I2C1_SCL	OLED_SCL
+63	PB9	I2C1_SDA	OLED_SDA
+64	PC10	GPIO_Input	SW3
+PERIPHERALS	MODES	FUNCTIONS	PINS
+ADC1	IN11	ADC1_IN11	PC4
+ADC1	IN12	ADC1_IN12	PC5
+DEBUG	Serial Wire	DEBUG_SWCLK	PA14-BOOT0
+DEBUG	Serial Wire	DEBUG_SWDIO	PA13
+I2C1	I2C	I2C1_SCL	PB8
+I2C1	I2C	I2C1_SDA	PB9
+SYS	SysTick	SYS_VS_Systick	VP_SYS_VS_Systick
+
+
+
+Pin Nb	PINs	FUNCTIONs	LABELs
+1	PC11	GPIO_Input	SW1
+2	PC12	GPIO_Output	RGB_DS4
+3	PC13	GPIO_Input	SW4
+6	PF3	GPIO_Output	RGB_DS1
+14	PC1	GPIO_Input	SW2
+15	PC2	GPIO_Output	RGB_DS2
+22	PA5	GPIO_Output	LD1
+25	PC4	ADC1_IN11	JOYSTICK_Y
+26	PC5	ADC1_IN12	JOYSTICK_X
+28	PB1	GPIO_Input	JOYSTICK_CLICK
+38	PC6	GPIO_Output	RGB_DS3
+45	PA13	DEBUG_SWDIO	
+46	PA14-BOOT0	DEBUG_SWCLK	
+49	PC9	GPIO_Output	LD2
+52	PD2	GPIO_Output	RGB_GREEN
+53	PD3	GPIO_Output	RGB_RED
+54	PD4	GPIO_Output	RGB_BLUE
+62	PB8	I2C1_SCL	OLED_SCL
+63	PB9	I2C1_SDA	OLED_SDA
+64	PC10	GPIO_Input	SW3
+
+
+
+SOFTWARE PROJECT
+
+Project Settings : 
+Project Name : StepCounter
+Project Folder : C:\Users\lucus\OneDrive - University of Canterbury\Classes\3rd Year\Ence361\StepCounter
+Toolchain / IDE : STM32CubeIDE
+Firmware Package Name and Version : STM32Cube FW_C0 V1.4.0
+
+
+Code Generation Settings : 
+STM32Cube MCU packages and embedded software packs : Copy only the necessary library files
+Generate peripheral initialization as a pair of '.c/.h' files per peripheral : Yes
+Backup previously generated files when re-generating : No
+Delete previously generated files when not re-generated : Yes
+Set all free pins as analog (to optimize the power consumption) : No
+
+
+Toolchains Settings : 
+Compiler Optimizations : 
+
+
+
+
+
