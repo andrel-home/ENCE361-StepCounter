@@ -10,6 +10,6 @@ or the distance travelled in either kilometres, yards. A buzzer would be sounded
 of the step goal, and the display would notify the user.
 
 ## Authors
- - Luke Burling
+ - Luke Burling (https://github.com/Lucusblucus)
  - Andre Liswoyo
 
